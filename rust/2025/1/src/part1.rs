@@ -25,6 +25,7 @@ pub fn solve(instructions: &Vec<String>) -> i32 {
             if position == 0 {
                 occurrences += 1;
             }
+
         });
 
     occurrences
